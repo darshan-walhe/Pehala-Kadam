@@ -1,0 +1,12 @@
+{
+  "name": "pehla-kadam",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pehla Kadam - AI-guided simulated savings and investing prototype for Indian women",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "server": "npm --prefix backend start",
+    "app": "npm --prefix app start",
+    "test": "npm --prefix backend test"
+  }
+}
